@@ -3,6 +3,8 @@
 **Alumno:** Capi (Manuel). Chino HSK2 → HSK3. Principiante programando.
 **Stack:** Python · FastAPI · Gradio · Supabase
 **Regla fija:** antes del proyecto, 30 min de chino.
+**Enfoque (ampliado 2026-11-26):** no solo hotel. Chino para profesionales hispanohablantes que atienden a turistas chinos: recepción + charla de viajes (de dónde vienen, qué han visitado, recomendaciones, transporte). El usuario hace de profesional; la IA hace de viajero chino.
+**Competencia vista:** apps de chino con roleplay de viajes y feedback de tonos (MandaLearn, Speak Chinese, Pingo AI, LingziAI, SuperChinese) → todas desde el punto de vista del turista y en inglés. Tutores de hostelería con IA (Berlitz Hotel Tutor, Dexway, ResortLingo) → enseñan INGLÉS. Hueco: hostelería/turismo en español → chino, con tus propios apuntes y errores.
 **Herramientas:** VS Code + su terminal (PowerShell). Todo se sube a GitHub desde el principio y en cada avance (commit pequeño por cada paso).
 **Instalado (comprobado 2026-11-26):** VS Code 1.147 · Git 2.55 · Python 3.15.2
 **Para qué es:** proyecto de PORTFOLIO. Producto = tutor de chino para recepcionistas de hotel. Capi lo construye él mismo (él escribe el código) y es su primer usuario: aprende chino y programación mientras lo hace, para poder decir "lo hice yo y aprendí". Tiene base de chino; las sesiones van a su nivel, con pinyin y traducción.
