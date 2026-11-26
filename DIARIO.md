@@ -18,7 +18,18 @@
 
 ## 2026-11-26 — Sesión 0 (arranque)
 - Se crea la carpeta del proyecto y este diario.
-- Chino: calentamiento de recepción (入住 / 护照 / 房间).
-- Lección: qué es un entorno virtual (venv) y por qué cada proyecto lleva el suyo.
-- **Tarea pendiente:** crear el venv en esta carpeta y activarlo. Pegar la salida a Claude para revisar.
-- Aprendido: (se rellena al acabar)
+- Chino: calentamiento de recepción: 你好 nǐ hǎo · 欢迎 huānyíng · 护照 hùzhào · 房卡 fángkǎ. (Mini reto "Hola, bienvenido" en pinyin: pendiente.)
+- **Repo:** https://github.com/capitan-manuel/hotel-chinese-tutor (público, rama `main`)
+- Usuario GitHub cambiado de `capitamanuel` a `capitan-manuel`.
+
+**Aprendido:**
+- VS Code ≠ Visual Studio. La terminal de VS Code es PowerShell.
+- `python -m venv .venv` crea la caja del proyecto; `.\.venv\Scripts\Activate.ps1` la activa → sale `(.venv)`.
+- `.gitignore`: lo que NO se sube (`.venv/`, `.env` con claves secretas).
+- Git: `git init` → `git status` (rojo = sin seguir, verde = listo) → `git add .` → `git commit -m "..."`.
+- `git branch -M main`: renombrar rama a `main`.
+- `winget install --id GitHub.cli` + `gh auth login` (el código nunca se comparte).
+- `gh repo create ... --public --source . --remote origin --push`: crea el repo y sube en un paso.
+- Mensajes de commit claros: dicen QUÉ se hizo.
+
+**Siguiente sesión:** S1 empieza — instalar la primera librería en el venv y escribir el primer script de Python (un saludo de recepción).
